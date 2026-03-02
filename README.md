@@ -73,3 +73,13 @@ You may use any of the standard packages included in Node.js or any third-party 
 - https://devcenter.heroku.com/articles/getting-started-with-nodejs#introduction
 
 [<img src="https://run.pstmn.io/button.svg" alt="Run In Postman" style="width: 128px; height: 32px;">](https://app.getpostman.com/run-collection/35315-d9a3fcba-354e-4cbe-9d2f-ea93c15a1673?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D35315-d9a3fcba-354e-4cbe-9d2f-ea93c15a1673%26entityType%3Dcollection%26workspaceId%3D9537543c-3737-4557-a3ce-8c5ed9249378#?env%5Bmccarthy-hw2%5D=W3sia2V5IjoiSldUIiwidmFsdWUiOiIiLCJlbmFibGVkIjp0cnVlLCJ0eXBlIjoiYW55Iiwic2Vzc2lvblZhbHVlIjoiSldULi4uIiwiY29tcGxldGVTZXNzaW9uVmFsdWUiOiJKV1QgZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBaQ0k2SWpRME1qZzRNVFJpTWprME5tUTNaR1JsWm1VeU1qazVaV1F3TkRsaFlqYzRObUU1TnpNd09XWWlMQ0oxYzJWeWJtRnRaU0k2SW1KaGRHMWhiaUlzSW1saGRDSTZNVGN6TmpFeE16TTFNSDAuQUdQOUlNd2JZR29EWUZSem5BcWRhZW43YkFTTG1RUTVzbnBHR3o4Z0NnRSIsInNlc3Npb25JbmRleCI6MH1d)
+
+
+
+## Postman Collection
+
+Public Postman Collection Link:
+https://postman.co/https://www.postman.com/yanethles-4332651/workspace/csc3916/collection/51909930-3abd25a6-f83a-4988-8e8d-abab300c9dca?action=share&creator=51909930&active-environment=51909930-ef44a824-636f-4330-9adb-432bfd53e1b0
+
+Environment Name:
+GARZA - HW2
