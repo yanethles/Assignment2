@@ -78,7 +78,6 @@ You may use any of the standard packages included in Node.js or any third-party 
 
 [View Postman Collection](https://www.postman.com/yanethles-4332651/workspace/csc3916/collection/51909930-3abd25a6-f83a-4988-8e8d-abab300c9dca?action=share&creator=51909930&active-environment=51909930-ef44a824-636f-4330-9adb-432bfd53e1b0)
 
-Environment Name: GARZA-HW2
 
 Environment Name:
 GARZA - HW2
