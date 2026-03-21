@@ -79,5 +79,16 @@ You may use any of the standard packages included in Node.js or any third-party 
 [View Postman Collection](https://www.postman.com/yanethles-4332651/workspace/csc3916/collection/51909930-3abd25a6-f83a-4988-8e8d-abab300c9dca?action=share&creator=51909930&active-environment=51909930-ef44a824-636f-4330-9adb-432bfd53e1b0)
 
 
-Environment Name:
-GARZA - HW2
+## Deployed API
+Base URL: https://assignment2-3hbk.onrender.com
+
+## Postman Collection
+The Postman collection is included in this repository as a JSON export.
+
+[Download Postman Collection](./postman/assignment2.postman_collection.json)
+
+Environment Name: GARZA-HW2
+
+## Notes
+The assignment materials were updated to include the Postman collection directly in the repository because the original shared Postman link was not accessible for grading.
+
